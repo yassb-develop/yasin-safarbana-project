@@ -9,14 +9,11 @@
       "Courier New", monospace;
     --color-white: #fff;
     --spacing: 0.25rem;
-    --text-sm: 0.875rem;
-    --text-sm--line-height: calc(1.25 / 0.875);
     --text-base: 1rem;
     --text-base--line-height: calc(1.5 / 1);
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
     --font-weight-bold: 700;
-    --leading-tight: 1.25;
     --leading-loose: 2;
     --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
@@ -170,8 +167,8 @@
   }
 }
 @layer utilities {
-  .row-end-auto {
-    grid-row-end: auto;
+  .m-6 {
+    margin: calc(var(--spacing) * 6);
   }
   .m-auto {
     margin: auto;
@@ -227,17 +224,8 @@
   .justify-self-center {
     justify-self: center;
   }
-  .rounded {
-    border-radius: 0.25rem;
-  }
-  .rounded-2xl {
-    border-radius: var(--radius-2xl);
-  }
   .rounded-\[0\.2rem\] {
     border-radius: 0.2rem;
-  }
-  .rounded-none {
-    border-radius: 0;
   }
   .rounded-xl {
     border-radius: var(--radius-xl);
@@ -246,19 +234,9 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
-  .border-2 {
-    border-style: var(--tw-border-style);
-    border-width: 2px;
-  }
   .border-solid {
     --tw-border-style: solid;
     border-style: solid;
-  }
-  .border-\[r\] {
-    border-color: r;
-  }
-  .border-\[rgb\] {
-    border-color: rgb;
   }
   .border-white {
     border-color: var(--color-white);
@@ -266,20 +244,11 @@
   .bg-\[rgb\(29\,29\,29\)\] {
     background-color: rgb(29,29,29);
   }
-  .p-0 {
-    padding: calc(var(--spacing) * 0);
-  }
-  .p-0\.5 {
-    padding: calc(var(--spacing) * 0.5);
-  }
   .p-1 {
     padding: calc(var(--spacing) * 1);
   }
   .p-1\.5 {
     padding: calc(var(--spacing) * 1.5);
-  }
-  .p-2 {
-    padding: calc(var(--spacing) * 2);
   }
   .text-left {
     text-align: left;
@@ -291,10 +260,6 @@
   .text-2xl\/\[2\.5rem\] {
     font-size: var(--text-2xl);
     line-height: 2.5rem;
-  }
-  .text-2xl\/loose {
-    font-size: var(--text-2xl);
-    line-height: var(--leading-loose);
   }
   .text-base {
     font-size: var(--text-base);
@@ -321,13 +286,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: rgb(147,147,147);
-      }
-    }
-  }
-  .hover\:bg-\[rgb\(239\,239\,239\)\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: rgb(239,239,239);
       }
     }
   }
